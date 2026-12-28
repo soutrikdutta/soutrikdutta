@@ -24,6 +24,10 @@
   <img src="https://komarev.com/ghpvc/?username=soutrikdutta&style=for-the-badge&color=38BDF8&label=VIEWS" alt="Profile Views" />
 </p>
 
+<p>
+  <a href="https://buildersof.tech/u/soutrikdutta/?utm_source=readme"><img src="https://buildersof.tech/u/soutrikdutta/badge.png" alt="Builder on GitHub. Builders of TIU, Techno India University" width="260"></a>
+</p>
+
 </div>
 
 ---
