@@ -43,7 +43,7 @@
 | :--- | :--- | :---: | :---: |
 | **ResQ** | AI-powered campus resilience & resource failover platform | [Live ↗](https://resq-jade-ten.vercel.app) | [Repo](https://github.com/soutrikdutta/ResQ) |
 | **TRUSIFY** | AI-powered web threat detection, phishing analysis & digital trust intelligence | [Live ↗](https://trusify.vercel.app) | [Repo](https://github.com/soutrikdutta/trusify) |
-| **SkillGrad** | Platform connecting students with paid industry projects & micro-internships *(Hult Prize 2026 — 2nd Runner-Up)* | [Live ↗](https://skillgrad.vercel.app) | Private |
+| **SkillGrad** | Platform connecting students with paid industry projects & micro-internships *(Hult Prize 2026 — 2nd Runner-Up)* | [Live ↗](https://skillgrad.vercel.app) | [Repo](https://github.com/soutrikdutta/skillgrad) |
 | **SHARODSHAV** | Smart Durga Puja planning platform for pandal discovery & route navigation *(HackRIT / DEVx 2.0)* | [Live ↗](https://pujo-planner-weld.vercel.app) | [Repo](https://github.com/soutrikdutta/sharodshava-pujo-planner) |
 | **CareerConnects** | Student, mentor, developer & startup hiring platform built with React, Tailwind & Firebase | [Live ↗](https://soutrik-careconnects.vercel.app) | [Repo](https://github.com/soutrikdutta/career-connects) |
 | **Ytify** | Modern music streaming & Dolby Atmos audio web & mobile experience | [Live ↗](https://soutrik-ytify.vercel.app) | [Repo](https://github.com/soutrikdutta/ytify) |
@@ -79,12 +79,7 @@
 
 ---
 
-### 📊 GitHub Stats
-
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=soutrikdutta&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=soutrikdutta&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8" alt="Top Languages" />
-</div>
+### 📊 GitHub Streak
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=soutrikdutta&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
@@ -93,5 +88,5 @@
 ---
 
 <div align="center">
-  <sub>Built with focus &amp; curiosity · <a href="https://soutrik.vercel.app">soutrik.vercel.app</a></sub>
+  <sub>Built with focus &amp; curiosity · <a href="https://soutrik.xyz">soutrik.xyz</a></sub>
 </div>
