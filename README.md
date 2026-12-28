@@ -1,6 +1,7 @@
 # Hi there, I'm Soutrik Dutta 👋
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-soutrik.vercel.app-black?style=for-the-badge&logo=google-chrome&logoColor=white)](https://soutrik.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-soutrik.xyz
+-black?style=for-the-badge&logo=google-chrome&logoColor=white)](https://soutrik.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Soutrik_Dutta-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/soutrik-dutta-245b93372/)
 
 I'm an **Engineering Student & Software Developer** based in Kolkata, India, currently pursuing B.Tech in Computer Science at **Techno India University**. I build clean, modern, and high-performance web applications and digital experiences.
